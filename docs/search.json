@@ -1,0 +1,16 @@
+[
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Roganci Fontelera",
+    "section": "",
+    "text": "This is a Quarto website built for my DCSI 521 Lab#2.\nSee the about for more information about me.\nTo learn more about Quarto websites visit https://quarto.org/docs/websites."
+  },
+  {
+    "objectID": "about.html",
+    "href": "about.html",
+    "title": "About",
+    "section": "",
+    "text": "Hi, I am Roganci Fontelera. Currently I am pursuing my MDS at University of British Columbia, Canada"
+  }
+]
